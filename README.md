@@ -1,3 +1,3 @@
 # SE
 2nd 
-my name is nabeela
+my name is Nabeela
